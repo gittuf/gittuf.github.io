@@ -10,7 +10,7 @@ permalink: /documentation/developers/comparison
 
 In this page, we compare gittuf with other systems that address Git repository
 security, commit authentication, and policy enforcement. The comparison criteria
-are directly drawn from [gittuf's goals](https://gittuf.dev/goals.html).
+are directly drawn from [gittuf's goals](https://gittuf.dev/documentation/developers/design).
 
 The systems being compared here are [Guix's git authentication
 model](https://guix.gnu.org/en/blog/2024/authenticate-your-git-checkouts/) and
