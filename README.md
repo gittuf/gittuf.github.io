@@ -20,5 +20,24 @@ Assuming [Jekyll] and [Bundler] are installed on your computer:
 
     The built site is stored in the directory `_site`.
 
+### Using Docker
+
+If you prefer not to install Ruby and Bundler locally, you can build and
+preview the site using [Docker]:
+
+1.  Build the development image:
+
+    ```sh
+    docker build --target dev -t gittuf-site:dev .
+    ```
+
+2.  Start the Jekyll server with live reload and preview it at
+    `localhost:4000`:
+
+    ```sh
+    docker run --rm -p 4000:4000 -p 35729:35729 -v "$(pwd):/site" gittuf-site:dev
+    ```
+
 [Jekyll]: https://jekyllrb.com/
 [Bundler]: https://bundler.io/
+[Docker]: https://www.docker.com/
