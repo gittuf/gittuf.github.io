@@ -34,7 +34,7 @@ After the non-gittuf user has pushed their changes to the remote repository, one
 gittuf user must pull the changes down, and run the RSL record workflow:
 
 ```
-gittuf rsl record <branch name>
+gittuf rsl record --local-only <branch name>
 ```
 
 The workflow must be invoked for every branch that the user made changes to.
