@@ -44,7 +44,7 @@ Let's start by defining the people we will need in the policy. To do this, use
 the `gittuf policy add-person` command:
 
 ```
-gittuf person add-person -k <your signing key> --public-key <the public keys of the person>
+gittuf policy add-person -k <your signing key> --person-ID <person identifier> --public-key <the public keys of the person>
 ```
 
 Repeat this as needed for each person that you want to be able to reference in
