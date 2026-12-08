@@ -57,6 +57,9 @@ Some of gittuf's features are:
 - **Backwards compatible:** gittuf is designed to be compatible with existing
   systems in the Git ecosystem, including popular SCPs like GitHub and GitLab.
   gittuf can also be used with existing repositories.
+- **Support for Post-Quantum Cryptography:** gittuf supports using post-quantum
+  signatures to verify changes to the repository. See what PQC support means in
+  gittuf [here](/documentation/consumers/pqc).
 
 ## Current Status
 
