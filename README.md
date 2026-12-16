@@ -25,18 +25,19 @@ Assuming [Jekyll] and [Bundler] are installed on your computer:
 If you prefer not to install Ruby and Bundler locally, you can build and
 preview the site using [Docker]:
 
-1.  Build the development image:
+1.  Build the image:
 
     ```sh
-    docker build --target dev -t gittuf-site:dev .
+    docker build -t gittuf-site .
     ```
 
-2.  Start the Jekyll server with live reload and preview it at
-    `localhost:4000`:
+2.  Start the Jekyll server with live reload:
 
     ```sh
-    docker run --rm -p 4000:4000 -p 35729:35729 -v "$(pwd):/site" gittuf-site:dev
+    docker run --rm -p 4000:4000 -p 35729:35729 -v "$(pwd):/site" gittuf-site
     ```
+
+    Once running, preview the site at [http://localhost:4000](http://localhost:4000).
 
 [Jekyll]: https://jekyllrb.com/
 [Bundler]: https://bundler.io/
