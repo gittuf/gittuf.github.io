@@ -1,0 +1,11 @@
+.git/
+.github/
+.qodo/
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+Dockerfile
+.dockerignore
