@@ -38,10 +38,10 @@ gittuf trust update-root-threshold -k <your signing key> --threshold <desired th
 ### Removing Root of Trust Users
 
 Should a user need to be removed from the root of trust, you must use the
-`remove-key` command:
+`remove-root-key` command:
 
 ```
-gittuf trust remove-key -k <your signing key> --root-key-ID <the ID of public key of the user to be removed>
+gittuf trust remove-root-key -k <your signing key> --root-key-ID <the ID of public key of the user to be removed>
 ```
 
 ## Policy Administrators
@@ -57,7 +57,7 @@ opted-in to.
 Add the users to be made policy administrators with:
 
 ```
-gittuf trust add-policy-key -k <your signing key> --policy-ley <the public key of the user to be added>
+gittuf trust add-policy-key -k <your signing key> --policy-key <the public key of the user to be added>
 ```
 
 As with the root of trust, gittuf also supports mandating a threshold of policy

@@ -17,7 +17,7 @@ to inform gittuf about the changes that you made. To do so, for each branch that
 you made changes to, you run:
 
 ```
-gittuf rsl record <branch name>
+gittuf rsl record --local-only <branch name>
 ```
 
 gittuf uses your signing key to sign the entry, and then records this entry in

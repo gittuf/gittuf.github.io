@@ -29,7 +29,7 @@ used by Delegated Policy Administrators must be initialized separately. The
 the `--policy-name` flag, like so:
 
 ```
-gittuf policy init -k <your sigining key> --policy-name <delegated policy name>
+gittuf policy init -k <your signing key> --policy-name <delegated policy name>
 ```
 
 ## Operations for Principals
