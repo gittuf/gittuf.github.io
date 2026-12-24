@@ -43,8 +43,8 @@ gittuf sync
 Or, you may use Git itself to synchronize gittuf's references:
 
 ```
-git push <remote> refs/gittuf/*
-git fetch <remote> refs/gittuf/*:refs/gittuf/*
+git push <remote> 'refs/gittuf/*'
+git fetch <remote> 'refs/gittuf/*:refs/gittuf/*'
 ```
 
 {: .warning}
